@@ -4,7 +4,7 @@ Tags: GraphQL, Headless, REST API, Decoupled, React
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 2.31.0
+Stable tag: 2.31.1
 License: GPL-3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Author: WPGraphQL, WordPress.org
@@ -397,6 +397,12 @@ The `uri` field was non-null on some Types in the Schema but has been changed to
 Composer dependencies are no longer versioned in Github. Recommended install source is WordPress.org or using Composer to get the code from Packagist.org or WPackagist.org.
 
 == Changelog ==
+
+= 2.31.1 =
+
+**Bug Fixes**
+
+* **deps-dev:** bump @wordpress/babel-preset-default from 9.0.0 to 10.1.0 ([#4802](https://github.com/wp-graphql/wp-graphql/issues/4802))
 
 = 2.31.0 =
 
