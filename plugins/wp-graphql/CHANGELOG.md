@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.31.1](https://github.com/wp-graphql/wp-graphql/compare/wp-graphql/v2.31.0...wp-graphql/v2.31.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump @wordpress/babel-preset-default from 9.0.0 to 10.1.0 ([#4802](https://github.com/wp-graphql/wp-graphql/issues/4802)) ([e2a1c14](https://github.com/wp-graphql/wp-graphql/commit/e2a1c149526f4f84b8c9b1a9e5997e8c42b894fa))
+
 ## [2.31.0](https://github.com/wp-graphql/wp-graphql/compare/wp-graphql/v2.30.0...wp-graphql/v2.31.0) (2026-12-15)
 
 
